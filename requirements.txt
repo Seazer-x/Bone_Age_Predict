@@ -16,10 +16,10 @@ tensorboard==2.21.0
 
 pandas==1.5.3
 seaborn==0.13.2
-streamlit==1.65.0
+streamlit==1.67.0
 albumentations==1.4.24
 
-PyYAML==6.0.3
+PyYAML==6.0.4
 scipy==1.15.3
 scikit-image==0.24.0
 scikit-learn==1.7.2
