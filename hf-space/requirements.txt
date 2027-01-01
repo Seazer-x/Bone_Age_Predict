@@ -8,13 +8,13 @@ opencv-python-headless==4.11.0.86
 Pillow==10.4.0
 matplotlib==3.10.9
 pandas==2.3.3
-PyYAML==6.0.3
+PyYAML==6.0.5
 scipy==1.15.3
 seaborn==0.13.2
 ipython==8.39.0
 psutil==6.1.1
-thop==0.1.1.post2209072238
-tqdm==4.70.1
+thop==0.1.4
+tqdm==4.70.2
 requests==2.34.2
 packaging==24.2
 setuptools==75.9.1
